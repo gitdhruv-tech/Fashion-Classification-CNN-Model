@@ -77,6 +77,8 @@ Open **http://localhost:8501** in your browser. The first launch is slow (Tensor
 | Bag | `Bag` |
 | Ankle boot | `Ankle_boot` |
 
+
+
 ---
 
 ## Custom Dataset Retraining
@@ -171,7 +173,7 @@ numpy
 pillow
 scikit-learn
 matplotlib
-pandas
+pandas    
 ```
 
 Full pinned versions in [`requirements.txt`](requirements.txt).
@@ -183,3 +185,4 @@ Full pinned versions in [`requirements.txt`](requirements.txt).
 - The baseline model `fashion_cnn.keras` is **never overwritten**. All candidate models are saved under `models/versions/`.
 - Model metadata and the active model pointer are stored in `models/` as plain JSON — easy to inspect or edit manually.
 - The `Shirt` class is inherently difficult (visually similar to T-shirt and Coat) and has lower confidence than other classes — this is consistent with the original Fashion-MNIST benchmark results.
+
